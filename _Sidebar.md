@@ -1,5 +1,5 @@
 # Project Setup
-1. [[UW FHIR CDS Hooks Tutorial Home]]
+1. [Home](https://github.com/uw-fhir/cds-services-tutorial/wiki/UW-FHIR-CDS-Hooks-Tutorial)
 
 # Walkthrough
 2. [[Cross Origin Resource Sharing (CORS)]]
