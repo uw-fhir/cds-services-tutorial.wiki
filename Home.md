@@ -72,11 +72,11 @@ is a Node.js web application framework that contains several HTTP utility method
 Once you have completed all the prerequisites, it's time to setup the project locally on your machine. Complete the
 following steps:
 
-1. Login to your Github account and navigate to the [tutorial repository](https://github.com/cerner/cds-services-tutorial).
+1. Login to your Github account and navigate to the [tutorial repository](https://github.com/uw-fhir/cds-services-tutorial).
 2. Clone the repository down to your machine using the following steps:
    - In your command prompt or terminal, navigate to the folder you would like your local copy of the repository to live
    - Once you're at the location in your file system, type the following command to clone the local copy of the repository to your machine:
-        > `git clone https://github.com/cerner/cds-services-tutorial.git`
+        > `git clone https://github.com/uw-fhir/cds-services-tutorial.git`
    - Navigate inside the local `cds-service-tutorial` repository folder on your command prompt or terminal
 3. Once you're inside the project directory, type the command `npm install` to install all dependencies for the project
 
